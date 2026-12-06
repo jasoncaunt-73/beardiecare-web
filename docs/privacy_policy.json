@@ -1,8 +1,8 @@
 {
   "appName": "BeardieCare",
   "packageId": "com.aistudio.beardiecare.xqmrtv",
-  "effectiveDate": "November 23, 2026",
-  "footerText": "© 2026 BeardieCare • Last updated November 23, 2026",
+  "effectiveDate": "December 6, 2026",
+  "footerText": "© 2026 BeardieCare • Last updated December 6, 2026",
   "sections": [
     {
       "id": "overview",
@@ -30,6 +30,14 @@
         {
           "label": "Local Preferences, App Lock & Reminders",
           "text": "Theme mode (Auto/Light/Dark), temperature unit (°F/°C), habitat metric toggles, 7/8-day supplement cycle configuration, custom supplement names, saved meal presets, custom care reminders, and an optional on-device salted/hashed 4–6 digit App Lock PIN are stored locally on your device. Biometric unlock relies strictly on the Android system biometric prompt; BeardieCare never accesses or stores raw fingerprint or facial recognition data."
+        },
+        {
+          "label": "Advertising & Consent Data (Free Tier)",
+          "text": "Unless you unlock the ad-free experience via the one-time Remove Ads purchase, BeardieCare displays banner advertisements through Google AdMob. In accordance with your Google User Messaging Platform (UMP) consent choices, Google AdMob may collect your device Advertising ID (AAID), approximate IP-derived location, and ad performance/interaction signals."
+        },
+        {
+          "label": "In-App Purchases (Google Play Billing)",
+          "text": "Optional one-time upgrades ('remove_ads') are processed directly by Google Play Billing. BeardieCare receives only an anonymized purchase token and entitlement status so ads stay hidden across sessions and devices—never your payment card or billing address."
         }
       ]
     },
@@ -52,6 +60,10 @@
         {
           "label": "Biometric Unlock (Optional, USE_BIOMETRIC)",
           "text": "Used only if you enable Biometric Unlock in Settings to verify your identity locally via Android's system prompt."
+        },
+        {
+          "label": "Advertising ID & Google Play Billing (AD_ID, BILLING)",
+          "text": "Included automatically by the Google Mobile Ads and Google Play Billing SDKs to support privacy-consented banner ads in the free tier and optional one-time Remove Ads purchases."
         }
       ],
       "footerNote": "BeardieCare does not request location, camera, microphone, contacts, or broad external storage permissions."
@@ -61,7 +73,8 @@
       "title": "4. Data Storage, Backups & Third-Party Services",
       "paragraphs": [
         "Your account and husbandry records are stored in Google Firebase Authentication and Cloud Firestore (provided by Google LLC) using security rules that restrict read/write access exclusively to your authenticated user ID.",
-        "BeardieCare contains no third-party advertising SDKs, does not sell personal data, and does not share your data with data brokers. Exported veterinary PDF reports, growth/milestone PNG cards, and JSON backup files (via Android's system file picker or Share sheet) are generated or read locally on your device only when you choose to export, share, or restore a backup. App Lock PIN hashes and authentication credentials are never included in exported backup files."
+        "For free-tier users, banner ads are served by Google AdMob and ad personalization choices are managed via Google's User Messaging Platform (UMP). You can review or change your ad consent settings anytime under Settings → Privacy Choices, or permanently disable all banner ads and AdMob ad loading with the one-time Remove Ads purchase via Google Play Billing.",
+        "BeardieCare does not sell personal pet records or husbandry data to data brokers. Exported veterinary PDF reports, growth/milestone PNG cards, and JSON backup files (via Android's system file picker or Share sheet) are generated or read locally on your device only when you choose to export, share, or restore a backup. App Lock PIN hashes and authentication credentials are never included in exported backup files."
       ]
     },
     {
