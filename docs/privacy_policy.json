@@ -1,8 +1,8 @@
 {
   "appName": "BeardieCare",
   "packageId": "com.aistudio.beardiecare.xqmrtv",
-  "effectiveDate": "December 6, 2026",
-  "footerText": "© 2026 BeardieCare • Last updated December 6, 2026",
+  "effectiveDate": "December 7, 2026",
+  "footerText": "© 2026 BeardieCare • Last updated December 7, 2026",
   "sections": [
     {
       "id": "overview",
@@ -29,7 +29,7 @@
         },
         {
           "label": "Local Preferences, App Lock & Reminders",
-          "text": "Theme mode (Auto/Light/Dark), temperature unit (°F/°C), habitat metric toggles, 7/8-day supplement cycle configuration, custom supplement names, saved meal presets, custom care reminders, and an optional on-device salted/hashed 4–6 digit App Lock PIN are stored locally on your device. Biometric unlock relies strictly on the Android system biometric prompt; BeardieCare never accesses or stores raw fingerprint or facial recognition data."
+          "text": "Theme mode (Auto/Light/Dark), temperature unit (°F/°C), time format (12-Hour/24-Hour), last selected dragon, habitat metric toggles, 7/8-day supplement cycle configuration, custom supplement names, saved meal presets, custom care reminders, and an optional on-device salted/hashed 4–6 digit App Lock PIN are stored locally on your device. Biometric unlock relies strictly on the Android system biometric prompt; BeardieCare never accesses or stores raw fingerprint or facial recognition data."
         },
         {
           "label": "Advertising & Consent Data (Free Tier)",
