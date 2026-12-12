@@ -52,7 +52,7 @@
           <div class="hero-banner-scrim" aria-hidden="true"></div>
           <div class="hero-banner-content">
             <div class="hero-badge-row">
-              <span class="pill-badge pill-terracotta">Android App &bull; v34.0</span>
+              <span class="pill-badge pill-terracotta">Android App</span>
               <span class="pill-badge pill-emerald">Desert &amp; Nocturnal M3 Theme</span>
             </div>
             <h1>Your Complete Pogona Sanctuary &amp; Care Companion</h1>
@@ -132,7 +132,8 @@
             <h3>Sanctuary &amp; Multi-Dragon Switcher</h3>
             <p>Manage one beardie or an entire reptile room from one unified Google-synced dashboard.</p>
             <ul class="feature-bullets">
-              <li>Live 1-second Age Ticker (days, weeks &amp; HH:MM:SS)</li>
+              <li>Configurable Live Age Ticker (Days, Weeks, Months, Years &amp; 12h/24h clock)</li>
+              <li>Optional second widget box tracking how long you&rsquo;ve owned your dragon</li>
               <li>Automatic life stage badges from Hatchling to Senior</li>
               <li>Hatchday &amp; Gotcha Day milestone countdowns</li>
               <li>Zero-permission Android Photo Picker for dragon avatars</li>
@@ -183,7 +184,7 @@
               <li>Switches Sanctuary supplement status to <em>Brumation Rest (Water Only)</em></li>
               <li>Log shallow hydration/soak check-ins and updated weight</li>
               <li>Flags weight drops &ge; 10% with a veterinary warning banner</li>
-              <li>Tracks active and completed brumation history cycles</li>
+              <li>Tap any active or completed log (with highlighted <strong>Ongoing</strong> badge) for an interactive weight graph</li>
             </ul>
           </article>
 
@@ -192,7 +193,7 @@
             <h3>Reminders, App Lock &amp; JSON Backups</h3>
             <p>Keep schedules consistent and protect your records with on-device security and full portability.</p>
             <ul class="feature-bullets">
-              <li>Daily care &amp; milestone alerts plus unlimited custom reminders</li>
+              <li>Daily &amp; one-time auto-off reminders with a scrollable wheel picker and full Notification Details splash screen</li>
               <li>On-device salted/hashed 4&ndash;6 digit PIN &amp; Biometric Unlock</li>
               <li>Export/Share complete <code>.json</code> backups &amp; Merge/Replace restore</li>
               <li>Every delete action across the app prompts for confirmation</li>
@@ -223,7 +224,7 @@
               <span class="pill-badge pill-amber" style="align-self:flex-start;">Winter Dormancy</span>
               <h3>Brumation Mode Safeguards</h3>
               <p style="margin:0;color:var(--muted);font-size:0.94rem;">
-                Start a brumation cycle in <strong>Care &rarr; Brumation</strong> with your dragon&rsquo;s starting weight. Log periodic soak &amp; hydration checks, watch automatic percentage-change safety checks, and tap <strong>Wake Up</strong> when appetite and basking return to normal.
+                Start a brumation cycle in <strong>Care &rarr; Brumation</strong> with your dragon&rsquo;s current weight. Log soak &amp; hydration checks, watch automatic percentage-change safety checks, tap any active or <strong>Ongoing</strong>/completed log card to inspect its interactive weight graph and notes, and tap <strong>Wake Up</strong> when appetite returns.
               </p>
             </div>
           </div>
@@ -268,14 +269,14 @@
             </ol>
           </article>
 
-          <article class="guide-card" data-guide-card data-category="dragons" data-keywords="age ticker hatchday gotcha day birthday anniversary milestone life stage">
+          <article class="guide-card" data-guide-card data-category="dragons" data-keywords="age owned ticker units days weeks months years 12 24 hour hatchday gotcha day birthday anniversary milestone life stage second widget">
             <div class="guide-card-cat">Sanctuary &amp; Dragons</div>
-            <h3>2. Live Age Ticker &amp; Milestone Countdowns</h3>
-            <p class="guide-summary">Follow exact chronological age and upcoming annual anniversaries.</p>
+            <h3>2. Live Age &amp; Owned Ticker &amp; Milestones</h3>
+            <p class="guide-summary">Customize age and time-owned units, toggle the second box, and follow annual anniversaries.</p>
             <ol class="guide-steps">
-              <li>View exact days old, weeks &amp; days, and the live <span class="font-mono">HH:MM:SS</span> counter on the Sanctuary dashboard.</li>
-              <li>Life stage pills update automatically: Hatchling (&lt;3m), Juvenile (3&ndash;9m), Sub-Adult (9&ndash;18m), Adult (18m&ndash;7y), Senior (7y+).</li>
-              <li>Hatchday and Gotcha Day cards count down to your dragon&rsquo;s next celebration and highlight on the day itself.</li>
+              <li>Open <strong>Settings &rarr; Live Age &amp; Owned Ticker</strong> to customize your dragon&rsquo;s age format (left box) and toggle <strong>Show Time Owned Ticker</strong> (right box) in <strong>Days</strong>, <strong>Weeks</strong>, <strong>Weeks &amp; Days</strong>, <strong>Months</strong>, <strong>Months &amp; Days</strong>, <strong>Years</strong>, or <strong>Years, Months &amp; Days</strong>.</li>
+              <li>The live clock inside the ticker follows your <strong>12-Hour</strong> or <strong>24-Hour</strong> preference in <strong>Settings &rarr; Time Format</strong>, and life stages update automatically from Hatchling (&lt;3m) to Senior (7y+).</li>
+              <li>Hatchday and Gotcha Day cards display time together in Years, Months, and Days and count down to your dragon&rsquo;s next celebration.</li>
             </ol>
           </article>
 
@@ -345,25 +346,25 @@
             </ol>
           </article>
 
-          <article class="guide-card" data-guide-card data-category="brumation" data-keywords="brumation sleep dormancy hydration soak weight drop wake up">
+          <article class="guide-card" data-guide-card data-category="brumation" data-keywords="brumation sleep dormancy hydration soak weight drop graph chart curve popup ongoing wake up notes">
             <div class="guide-card-cat">Brumation</div>
-            <h3>9. Brumation Tracker &amp; Hydration Checks</h3>
-            <p class="guide-summary">Safely track winter rest, weight stability, and soak check-ins.</p>
+            <h3>9. Brumation Tracker, Weight Graphs &amp; Hydration</h3>
+            <p class="guide-summary">Track winter rest, weigh-ins, and per-cycle weight graphs.</p>
             <ol class="guide-steps">
-              <li>Open <strong>Care &rarr; Brumation</strong> and tap <strong>Start Brumation Tracker</strong> with your dragon&rsquo;s starting weight.</li>
-              <li>Log <strong>Hydration Check</strong> soaks and weights during rest—BeardieCare warns if weight drops &ge; 10%.</li>
-              <li>Tap <strong>Wake Up</strong> once basking and normal feeding resume to archive the completed cycle.</li>
+              <li>Open <strong>Care &rarr; Brumation</strong> and tap <strong>Start Brumation Tracker</strong>, entering your dragon&rsquo;s current weight fresh (never pre-filled) and optional notes.</li>
+              <li>Log <strong>Hydration Check</strong> soaks with an optional fresh weight entry—BeardieCare flags a &ge; 10% weight drop as a veterinary warning, and highlights active cycles in <strong>Brumation History</strong> with an <strong>Ongoing</strong> badge.</li>
+              <li>Tap the <strong>Active Cycle</strong> card or any log in <strong>Brumation History</strong> to open an interactive weight graph popup and tap plotted points to inspect check-in notes; tap <strong>Wake Up</strong> when normal basking resumes.</li>
             </ol>
           </article>
 
-          <article class="guide-card" data-guide-card data-category="settings" data-keywords="notifications alerts reminders alarm custom time daily permission theme dark light auto 12 hour 24 am pm format">
+          <article class="guide-card" data-guide-card data-category="settings" data-keywords="notifications alerts reminders alarm custom time daily one time auto off wheel picker splash details test permission theme dark light auto 12 hour 24 am pm format">
             <div class="guide-card-cat">Alerts, Lock &amp; Backup</div>
-            <h3>10. Time Format, Notifications &amp; Custom Reminders</h3>
-            <p class="guide-summary">Choose 12-hour or 24-hour clocks, customize themes, and schedule reliable alerts.</p>
+            <h3>10. Time Format, Wheel Picker &amp; Notification Details</h3>
+            <p class="guide-summary">Choose 12h/24h clocks, schedule daily or one-time alerts, and view full alert details.</p>
             <ol class="guide-steps">
-              <li>Set <strong>Time Format</strong> to <strong>12-Hour</strong> (default) or <strong>24-Hour</strong> in <strong>Settings</strong>; all reminders and logged timestamps adapt automatically.</li>
+              <li>Set <strong>Time Format</strong> to <strong>12-Hour</strong> (default) or <strong>24-Hour</strong> in <strong>Settings</strong>; live tickers, reminders, and logged timestamps adapt automatically.</li>
               <li>Set <strong>Appearance Theme</strong> (Auto, Light, Dark) and configure daily feeding &amp; Hatchday/Gotcha Day alerts in <strong>Care &rarr; Reminders</strong>.</li>
-              <li>Use <strong>Settings &rarr; Custom Care Reminders &rarr; Add Reminder</strong> for misting or soaks—in 12-hour mode, your AM/PM selection stays preserved even when clearing hour or minute digits.</li>
+              <li>Tap <strong>Settings &rarr; Care Notifications &rarr; Add Reminder</strong> to pick times on a scrollable hour/minute wheel with daily repeat or one-time auto-off; tap any alert (or <strong>Send Test Notification</strong>) to open the Notification Details splash screen.</li>
             </ol>
           </article>
 
